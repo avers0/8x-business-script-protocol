@@ -1,6 +1,6 @@
 # 8x.business script protocol
 
-How 8x.business scripts get written, plus the stored reference content behind them. Internal use only: keep this repo private, since it holds other creators' transcripts and internal notes.
+How 8x.business scripts get written, plus the stored reference content behind them.
 
 | File | What it holds |
 |---|---|
