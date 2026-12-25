@@ -140,6 +140,7 @@ Internal file, built on 25 December 2026. Part A is how a script gets made, star
   - [Screened reels: PASS (259)](#screened-reels-pass-259)
   - [Screened reels: Not passed or not auditable (1224)](#screened-reels-not-passed-or-not-auditable-1224)
   - [Screened reels only in the older sheet (110)](#screened-reels-only-in-the-older-sheet-110)
+  - [Viewing notes only in the older sheet (45)](#viewing-notes-only-in-the-older-sheet-45)
   - [math.flo.peter — 7 shared reels, watched 2 Dec 2026.xlsx](#mathflopeter--7-shared-reels-watched-2-dec-2026xlsx)
   - [8x_creator_hunt.xlsx](#8x_creator_huntxlsx)
 - [8. Topics, ideas, context and calendar](#8-topics-ideas-context-and-calendar)
@@ -32784,6 +32785,100 @@ The older copy scored the shared reels differently; the main file above is used 
 | @saakshiityaagii | https://www.instagram.com/p/DKNHa4rygTC/ | 2025-05-28 | 100 | 2 | Day-in-the-life teaser — 21 days building with a co-founder | carousel (personal) |  | 15 | FAIL |  |  | YES | WATCHED: day-in-the-life teaser carousel — 21 days building with a co-founder, no lesson. [audit components not in source file] |
 | @saakshiityaagii | https://www.instagram.com/p/DCbDms1pGl9/ | 2024-11-15 | 141 | 11 | Workday photo diary | carousel (personal) |  | 16 | FAIL |  |  | YES | WATCHED: workday photo diary, oldest post in set (Nov 2024). [audit components not in source file] |
 | @saakshiityaagii | https://www.instagram.com/p/DTp6VeNE9lq/ | 2026-01-18 | 345 | 23 | Vision-board night with friends — collab post by Pratistha Patel, Sakshi co-author | carousel (personal) |  | 16 | FAIL |  |  | YES | WATCHED: vision-board night — NOT her post; author Pratistha Patel, Sakshi co-author/tagged. Personal/community ritual. [audit components not in source file] |
+
+### Viewing notes only in the older sheet (45)
+
+- @saakshiityaagii · 2025-09-06 · Two-word caption, "Work. Repeat." (cluster ×5 with N134–N137)  
+  WATCHED: same silent mood clip ×5 (6 Sep 2025) — dim Starbucks at night, woman in black at round wooden table, MacBook, Starbucks cup, green Hydro Flask; sped-up 'Mockingbird' audio; caption 'Work. Repeat.' FAIL 16/25 stands.
+- @saakshiityaagii · 2025-09-06 · Same "Work. Repeat." as N133 (cluster ×5)  
+  WATCHED: same silent mood clip ×5 (6 Sep 2025) — dim Starbucks at night, woman in black at round wooden table, MacBook, Starbucks cup, green Hydro Flask; sped-up 'Mockingbird' audio; caption 'Work. Repeat.' FAIL 16/25 stands.
+- @saakshiityaagii · 2025-09-06 · Same "Work. Repeat." as N133 (cluster ×5)  
+  WATCHED: same silent mood clip ×5 (6 Sep 2025) — dim Starbucks at night, woman in black at round wooden table, MacBook, Starbucks cup, green Hydro Flask; sped-up 'Mockingbird' audio; caption 'Work. Repeat.' FAIL 16/25 stands.
+- @saakshiityaagii · 2025-09-06 · Same "Work. Repeat." as N133 (cluster ×5)  
+  WATCHED: same silent mood clip ×5 (6 Sep 2025) — dim Starbucks at night, woman in black at round wooden table, MacBook, Starbucks cup, green Hydro Flask; sped-up 'Mockingbird' audio; caption 'Work. Repeat.' FAIL 16/25 stands.
+- @saakshiityaagii · 2025-09-06 · Same "Work. Repeat." as N133 (cluster ×5)  
+  WATCHED: same silent mood clip ×5 (6 Sep 2025) — dim Starbucks at night, woman in black at round wooden table, MacBook, Starbucks cup, green Hydro Flask; sped-up 'Mockingbird' audio; caption 'Work. Repeat.' FAIL 16/25 stands.
+- @saakshiityaagii · 2025-09-05 · Five-point listicle in caption: work standards — quality, 12–14 hour days, aligned circle, one goal, iron-clad boundaries (cluster ×6 with N140–N144)  
+  WATCHED: same night-desk video ×6 (5 Sep 2025) — back to camera, striped shirt, desk lamp, laptop + notebook; 'My Non-Negotiables As A 21yo Founder Of A 6-Fig USD Agency'; 5 points in caption. FAIL 17/25 stands.
+- @saakshiityaagii · 2025-09-05 · Same work-standards listicle as N139 (cluster ×6)  
+  WATCHED: same night-desk video ×6 (5 Sep 2025) — back to camera, striped shirt, desk lamp, laptop + notebook; 'My Non-Negotiables As A 21yo Founder Of A 6-Fig USD Agency'; 5 points in caption. FAIL 17/25 stands.
+- @saakshiityaagii · 2025-09-05 · Same work-standards listicle as N139 (cluster ×6)  
+  WATCHED: same night-desk video ×6 (5 Sep 2025) — back to camera, striped shirt, desk lamp, laptop + notebook; 'My Non-Negotiables As A 21yo Founder Of A 6-Fig USD Agency'; 5 points in caption. FAIL 17/25 stands.
+- @saakshiityaagii · 2025-09-05 · Same work-standards listicle as N139 (cluster ×6)  
+  WATCHED: same night-desk video ×6 (5 Sep 2025) — back to camera, striped shirt, desk lamp, laptop + notebook; 'My Non-Negotiables As A 21yo Founder Of A 6-Fig USD Agency'; 5 points in caption. FAIL 17/25 stands.
+- @saakshiityaagii · https://www.instagram.com/reel/DON4zb3k1uN · 2025-09-05 · Same work-standards listicle as N139 (cluster ×6)  
+  WATCHED: same night-desk video ×6 (5 Sep 2025) — back to camera, striped shirt, desk lamp, laptop + notebook; 'My Non-Negotiables As A 21yo Founder Of A 6-Fig USD Agency'; 5 points in caption. FAIL 17/25 stands.
+- @saakshiityaagii · 2025-09-03 · CTA caption: DM me for similar results (cluster ×5 with N147–N150); results themselves NOT CHECKED  
+  WATCHED: same direct-to-camera desk take ×5 (3 Sep 2025) — home office, black tee + jeans; client claim $11,000 leads + $8,000 closed in 5 days (her claim, UNVERIFIED); 3 steps — profile optimization, service page, trust-building content. FAIL 17/25 stands.
+- @saakshiityaagii · 2025-09-03 · Same DM-for-results CTA as N146 (cluster ×5)  
+  WATCHED: same direct-to-camera desk take ×5 (3 Sep 2025) — home office, black tee + jeans; client claim $11,000 leads + $8,000 closed in 5 days (her claim, UNVERIFIED); 3 steps — profile optimization, service page, trust-building content. FAIL 17/25 stands.
+- @saakshiityaagii · 2025-09-03 · Same DM-for-results CTA as N146 (cluster ×5)  
+  WATCHED: same direct-to-camera desk take ×5 (3 Sep 2025) — home office, black tee + jeans; client claim $11,000 leads + $8,000 closed in 5 days (her claim, UNVERIFIED); 3 steps — profile optimization, service page, trust-building content. FAIL 17/25 stands.
+- @saakshiityaagii · https://www.instagram.com/reel/DOJDazok-ri · 2025-09-03 · Same DM-for-results CTA as N146 (cluster ×5)  
+  WATCHED: same direct-to-camera desk take ×5 (3 Sep 2025) — home office, black tee + jeans; client claim $11,000 leads + $8,000 closed in 5 days (her claim, UNVERIFIED); 3 steps — profile optimization, service page, trust-building content. FAIL 17/25 stands.
+- @dibratto · https://www.instagram.com/reel/DfmnFj7hMnQ · 2026-11-11 · Clip fragment — hook-only caption about doing the opposite of the shown behaviour to generate pipeline; substance in unseen video  
+  WATCHED: same video as #22 — porch talking-head, "How I'd Run My Enemy's LinkedIn": seven sabotage tactics with LinkedIn mockups (engagement pods, DM-for-call, Claude-written posts, impressions-only success, generic headline, 1 post/week). Trial repost.
+- @dibratto · https://www.instagram.com/reel/DfkBMBkBGyk · 2026-11-10 · Same hook-only caption as #17 — clip fragment  
+  WATCHED: same video as #22 — "How I'd Run My Enemy's LinkedIn": seven sabotage tactics, with visual overlays (48,912-impression analytics, content calendar, "Sarah Chen" DM mock, engagement-pod thread, Claude prompt). Trial repost.
+- @dibratto · https://www.instagram.com/reel/Dfj-QS-RxeK · 2026-11-10 · Same hook-only caption as #17 — clip fragment (best of the cluster)  
+  WATCHED: "How I'd Run My Enemy's LinkedIn (If I wanted them to generate 0 pipeline)" — blue hoodie and cap, porch, LinkedIn UI mockups: seven bad practices as sabotage. Main cut of the #17–#22 cluster.
+- @dibratto · https://www.instagram.com/reel/DffCivZRpN0 · 2026-11-08 · Clip fragment — agency AI content use cases, pitched as good uses vs slop; substance in unseen video  
+  WATCHED: same video as #26 — porch talking-head, "Non-slop AI content use cases": five AI workflows (ChatGPT/Claude headline scrape, Claude Code + Apify competitor scraping, Opus 5.5 infographics, Grok Bot trends, sales-call transcripts into Claude). Trial repost.
+- @dibratto · https://www.instagram.com/reel/DffA5nWxJjj · 2026-11-08 · Same caption as #24 — clip fragment (best of the cluster)  
+  WATCHED: "Non-slop AI content use cases" — blue hoodie and cap, covered porch (SF): five tips with overlaid graphics and screen recordings (ChatGPT, Claude, Apify, Grok). Main cut of the #24–#29 cluster. Flag: "ghostwritten for 50+ founders" (his claim, REPORTED).
+- @dibratto · https://www.instagram.com/reel/Dfe9vouxjlo · 2026-11-08 · Same caption as #24 — clip fragment  
+  WATCHED: same video as #26 — "How to use AI for content (no slop)": Claude Code + Apify, Grok Bot, Opus 5.5 infographics, ChatGPT scheduled tasks, sales-call transcripts into Claude. Second cut.
+- @vinmatano · https://www.instagram.com/reel/DcO-6zBPX3Z · 2026-08-19 · Short joke asking why so many people are from New Jersey  
+  WATCHED: 'Why is everybody you meet from New Jersey?' — Anne Hathaway, Gary Vee, Shaq, Einstein; regional pride joke. FAIL 14/25 stands.
+- @vinmatano · https://www.instagram.com/reel/DKVgoKhPgKh · 2025-05-31 · Caption only says 'The final boss'; content unknown from caption  
+  WATCHED: man on a plane — 'Oh, you raw dog flights? I do LinkedIn Learning flights.' Viral meme-joke riding the raw-dogging-flights trend; FAIL 14/25 stands, cause now KNOWN.
+- @vinmatano · https://www.instagram.com/reel/C6oOuG9ONl9 · 2024-05-06 · Asks sellers at an event their favourite discovery question  
+  WATCHED: discovery-questions vox-pop at a Demandbase event, NYC — future-pacing, 'peeling back the onion'. Rep-facing; FAIL 12/25 stands.
+- @vinmatano · https://www.instagram.com/reel/C6bWBkuusAw · 2024-05-01 · Asks which cold call opener is the favourite  
+  WATCHED: cold-call openers street vox-pop at NYC tech mixer — permission-based opener, stacking context. Rep-facing; FAIL 13/25 stands.
+- @vinmatano · https://www.instagram.com/reel/CmPK8PKDaq6 · 2022-12-16 · AI is the future (AI-art themed)  
+  WATCHED: Maker.ai demo — one sentence 'Email Prospecting 101' → full LinkedIn post in seconds. AI-tool demo; FAIL 16/25 stands.
+- @mollystovold · https://www.instagram.com/reel/DfXY_2lR7G3 · 2026-11-05 · Going viral but projecting the wrong image — Codie Sanchez on dressing better; comfort creator vs professional  
+  WATCHED: lavender turtleneck, couch. 'How to GO VIRAL ON LINKEDIN BUT ALSO SABOTAGE YOUR BRAND' — raw casual photos (founders in comfies) go viral but undermine premium positioning; use sparingly (once a week); 'Authority is earned in public', 'Your brand is a promise'; claims $600k+ from her founder brand. CORRECTION: FAIL 17/25 → PASS 19/25 (3-5-3-4-4) — a founder-positioning lesson, not a Codie Sanchez commentary as the paraphrase suggested; directly Echo-relevant. ★ COPYABLE.
+- @mollystovold · https://www.instagram.com/reel/DfVBSK1R8HY · 2026-11-04 · "It starts and ends with you" — origin story  
+  WATCHED: cross-legged on armchair, oversized pink t-shirt dress, white socks, mic. On-screen text: 'I hated my boss so I quit / I hated instagram so I posted on linkedin / I hated not having time for myself so I built a business that supports me.' Personal empowerment origin story, no music/effects. Likes 66 on this watch (37 in the file) — drift. Score stands (FAIL).
+- @mollystovold · https://www.instagram.com/reel/De-G3uGRLk0 · 2026-10-26 · Paris Hilton's LinkedIn strategy — respect for her as a businesswoman  
+  WATCHED: lavender turtleneck, 'Don't Sleep on LinkedIn' series. Paris Hilton LinkedIn breakdown — 'the CEO, the chairwoman': 164,446 followers, 11:11 Media, Cannes, brand partnerships, $10M+ last year, net worth $300–400M (her claims, REPORTED); contrasts with pink-aesthetic IG persona. CORRECTION: FAIL 17/25 → PASS 19/25 (3-5-3-4-4) — same series/format as #139 Snoop (PASS) and #165 Gwyneth (corrected PASS); the 'respect for her as a businesswoman' paraphrase understated a full strategy breakdown. ★ COPYABLE.
+- @mollystovold · https://www.instagram.com/reel/Dej6aXthXs2 · 2026-10-16 · Obsessed with Gwyneth Paltrow — sophistication, grace, elegance; tattoos and braids instead  
+  WATCHED: indoors talking head. Gwyneth Paltrow LinkedIn strategy breakdown — 'venture-backed founder queen', Founder & CEO of Goop, investor, speaker; Goop 17-year evolution, profitability, retail, AI investments (Forethought); profile screenshots (125,277 followers, Top Voice), Summit 2026 keynote; comment CHEATSHEET for the 8-step guide. CORRECTION: FAIL 14/25 → PASS 18/25 (3-5-3-4-3) — the caption paraphrase ('obsessed with Gwyneth') understated a full named-founder LinkedIn breakdown, the same family as #139 Snoop (PASS 18/25) and #166. ★ COPYABLE.
+- @mollystovold · https://www.instagram.com/reel/DeZ8qgPx0Lj · 2026-10-12 · "Promise me you'll never do this" — origin story intro (retreat → minimum wage → quadrupled salary)  
+  WATCHED: pink shirt + mic. 'HOW & WHEN TO POST ON LinkedIn' — established creators can post irregularly (algorithm knows their expertise); new creators must 'build before you stop' (90 days, 2x/week). Analytics screenshots: client 11,519 followers (+3,822%), 19,002 impressions (+886%) in 24 days; her own 87,682 followers in screenshot. NOTE: another follower variant, 87,682 — drift set grows (see reconciliation). Score stands (FAIL).
+- @mollystovold · https://www.instagram.com/reel/DeR_sAIhqTS · 2026-10-09 · Feed full of screenshots of ridiculously low impressions last week — happened to everyone, even big names  
+  WATCHED: mic talking head. 'How to BUILD AN ALGORITHM PROOF PERSONAL BRAND' — impressions dropped everywhere; her own analytics; 3 strategies: differentiate with consistent visual identity (cites Lauren Dudley, green hat), move audience off-platform with high-value lead magnets + email nurture so bookings continue in downturns, stay consistent (no panic posting / platform jumping). Score stands (FAIL — creator-facing generic method, (1)=2).
+- @mollystovold · https://www.instagram.com/reel/DdoxgiWs2e0 · 2026-09-23 · Shut down retreat business in 2020; build your brand in the background, 1 hour a week, while employed  
+  WATCHED: direct-to-camera tutorial. 'How to GET A JOB ON LINKEDIN AFTER RUNNING YOUR OWN BUSINESS' — 6 steps: reposition profile as thought leader (not conversion founder), content from employee perspective, update top-5 skills, new recommendations via script, avoid Easy Apply (find hiring manager, cheeky DM), Open to Work visible to recruiters only. NOTE: video differs from caption paraphrase (retreat-shutdown story) — the tutorial is the content. Score stands (FAIL — job-seeker content, (1)=2).
+- @mollystovold · https://www.instagram.com/reel/DdWK4f8M3Ib · 2026-09-16 · Reality stars bought back their time in 3 weeks — what corporate Britain takes 25 years to do; Faye +40,000 followers  
+  WATCHED: talking head, pink sleeveless top. 'Hot Take: LOVE IS BLIND IS A CAREER HACK' — cast left £45k corporate jobs; Faye Domaille £83k/yr EA → 100k+ IG followers (+40k during production); ~3 long-term brand deals replace her salary. Article screenshots + IG profile images. Reality-TV career commentary. Score stands (FAIL).
+- @mollystovold · https://www.instagram.com/reel/DdUJuJYs1nf · 2026-09-15 · Laughing at herself — said TMBTT, dyslexic  
+  WATCHED: pink sleeveless top, home office, mic. TMBTT framework retell — same 5-day schedule as #136/#171 (third cut of the method): Top attract / Middle trust / Bottom convert; husband Oscar 12,343 in a year; claims $600k+ / $605,473.47 on screen; brief sexual-position joke about the acronym. NOTE: file paraphrase said 'laughing at herself' — the video is a full TMBTT explainer. Score stands (FAIL — (1)=1).
+- @mollystovold · https://www.instagram.com/reel/DdJ6WGWsSyZ · 2026-09-11 · "He thinks he can just not post and rely on his clients' videos for leads — delulu"  
+  WATCHED: pink sleeveless top + mic. Her 'editing secret' — outsources to editor Quinten Jacobs ('Quinny') and his white-label agency EditLab (co-authors on the post); used to post single images/copy only, then polished video gained traction; new-mother justification for hiring help; comment screenshots praising the edit. NOTE: video differs from caption paraphrase ('delulu' commentary) — the video is the editing-outsourcing reveal. Score stands (FAIL).
+- @mollystovold · https://www.instagram.com/reel/DdCV-9XxgrB · 2026-09-08 · "I always have receipts"  
+  WATCHED: pink sleeveless jumpsuit, barefoot in beige armchair. 'I always have receipts' — defends her carousels-declining claim against commenter 'nidhiilala' with 2026 data charts: carousels 4.3% of posts, 12% reach vs images/text; LinkedIn penalises abandonment, rewards completion; carousels top in 2025, replaced by Image+text/Text/Polls in 2026. CORRECTION: FAIL 18/25 → PASS 20/25 (3-5-3-5-4) — a data-led algorithm/format explainer, same family as #93 (21/25) and #126 (19/25); the 'one-liner' paraphrase understated it. ★ COPYABLE.
+- @mollystovold · https://www.instagram.com/reel/Dc6ddACMcEe · 2026-09-05 · 5 things — no daily huddles, bonus structures, hire from within, pay for courses, quarterly reviews  
+  WATCHED: barefoot in beige armchair, pink sleeveless jumpsuit, pop song. 'Controversial ways I run my gen z team as a millennial boss' — no daily huddles, bonus structures, hire from within, pay for courses + time, quarterly reviews. Employer-culture list. Score stands (FAIL).
+- @mollystovold · https://www.instagram.com/reel/Dc36po2sAcV · 2026-09-04 · Least impressive person in the room — Oxford, Dragon's Den, unicorn startups; copywriter in a campervan  
+  WATCHED: pink sweatshirt talking head. Broke copywriter in a campervan on Oxford/unicorn/Dragons' Den friends' driveways ('what they earned in a single day in a month'), rejected/pitched again, friend retired at 30; moved into a villa next door 3 months ago. Reflective founder story. Likes 59 on this watch (52 in the file) — drift. Score stands (FAIL).
+- @mollystovold · https://www.instagram.com/reel/DcwGnuOMuWW · 2026-09-01 · "So cheeky some of the things they do" — leveraging every unfair advantage  
+  WATCHED: chair + mic talking head. 'THE LinkedIn THOUGHT LEADERS Are GASLIGHTING US' — reframe corporate wins (Vogue feature), paid PR agents for TEDx ('money equals speed'), AI-generated stage photos for instant authority; viewers don't need an invitation. NOTE: file date 2026-09-01 vs fresh pull 2026-09-01 (same 77 likes) — timezone artifact, date corrected. Score stands (FAIL).
+- @mollystovold · https://www.instagram.com/reel/Dax86p0MSKs · 2026-07-14 · "He is the best business decision I have ever made" (husband)  
+  WATCHED: personal-story montage — 2022 proposal on jungle deck, quit corporate, depression/antidepressants, acne, 2am work; husband chose her at her worst; kickboxing, off meds; built LinkedIn brand + two multi-six-figure businesses; pregnant mirror selfie; passive-income maternity; family on rocky shore. Ends: follow for help building yours. Kanye West audio. Personal founder story. Score stands (FAIL).
+- @mollystovold · https://www.instagram.com/reel/DM7fegtMEMG · 2025-08-04 · Same snake caption as #68 (cluster copy 2 of 2 — the one that got likes)  
+  WATCHED: snake in the Bali villa — newborn 'bubba' asleep, frantic search, ChatGPT says blanket the floor with flour (two bags spread through bedroom/hallway), snake reappears under the couch, two local men catch it bare-handed; Jet2 holiday jingle over headboard-moving footage. 'Bali living keeps you humble.' Personal story. Score stands (FAIL).
+- @mollystovold · https://www.instagram.com/reel/DMcb_CvMgMP · 2025-07-23 · 24 hours bouncing a baby; Qatar Qsuite wasted; 22 minutes sleep (Oura ring)  
+  WATCHED: Qatar flight copy 1 of 3 — 'bouncing a baby in the back', Hamad Qsuite counter, grey sports bra + pink sweatpants, maroon-grey business seat, baby asleep on chest, beige backpack; 22 minutes sleep (Oura ring), failed feeding on takeoff; caption pivots to budget-travel past → first-class now via personal branding + masterclass CTA. Same story as #57/#58, different cut. Personal. Score stands (FAIL).
+- @mollystovold · https://www.instagram.com/reel/DMce9LeMiRx · 2025-07-23 · Same Qatar-flight caption as #56 (cluster copy 2 of 3)  
+  WATCHED: Qatar flight copy 2 of 3 — same 'babies don't care if you fly business class' story as #56/#58 (weary mother, teething infant, Oura-ring sleep, discount-flights past → Qsuite now, masterclass CTA). Personal. Score stands (FAIL).
+- @mollystovold · https://www.instagram.com/reel/DMcgR1IsUWK · 2025-07-23 · Same Qatar-flight caption as #56 (cluster copy 3 of 3 — the one that got likes)  
+  WATCHED: Qatar Airways business-class flight with teething baby — check-in at C22 Business counter, terminal walk with baby in front carrier, reclined in business-class pod with baby asleep on chest. On-screen: 'babies don't care if you fly business class'. Comments empathise (sleeplessness, teething, breastfeeding advice); minority push back (why fly with a tiny baby). Personal. Score stands (FAIL).
+- @mollystovold · https://www.instagram.com/reel/DL9UKXitmxa · 2025-07-10 · Same surfing caption as #44 (cluster copy 3 of 3 — the one that got likes)  
+  WATCHED: Bali surf day with partner Os and the dogs — villa backyard, sunscreen, scooter to Padang Padang Beach, catches a wave, dogs wait on shore. 'come surf in Bali with me and the doggos 🏄🏼‍♀️'. Personal lifestyle vlog. Score stands (FAIL).
+
 
 ### math.flo.peter — 7 shared reels, watched 2 Dec 2026.xlsx
 
