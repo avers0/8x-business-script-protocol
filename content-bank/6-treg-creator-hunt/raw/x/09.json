@@ -1,0 +1,1 @@
+{"q": "\"linkedin influencer\" min_faves:500", "raw": "{\"result\":{\"error\":\"Rate limit exceeded — your plan allows 2 requests per second.\",\"retry_after\":null},\"_treg\":{\"http_status\":429,\"call_id\":\"01a26b4ac66b7ef4b46853f58e5c0960\",\"charged_micro\":0}}\n"}

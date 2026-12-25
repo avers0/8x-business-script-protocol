@@ -1,0 +1,15 @@
+LinkedIn content bank (8x.business),
+Built,7 Dec 2026
+How to sort,Every sheet has filters on row 1. Click the arrow on a header to sort or filter. Frozen top row.
+Reels,"Every small-creator reel: numbers, format, spoken hook, line 2, structure, proof, CTA, on-screen notes, full transcript, link. x_median = plays / that creator's median. Outperformed Y = beat own median."
+Hooks,"Spoken line 1 + line 2 of every reel, ranked by x_median. Filter format or creator to compare hooks of one kind."
+Formats,The 9 script formats the skill uses (A-I) with evidence and fill-in template.
+CTAs,"Every CTA used, grouped by type, with reel count, median x_median and % outperformed."
+Rules,Script rules from the linkedin-reel-scriptwriter skill and cross-creator findings.
+Phrasebank,"Intro lines, list tics, re-hooks, stakes lines, proof shapes, named methods, satire endings, CTA lines, banned lines."
+8x scripts,Rows from the 8x.business scripts already written (hook options + beat tables).
+Context bank,"Findings, numbers, formats, script angles from 8x_script_context_bank.docx."
+Trending posts,"LinkedIn posts pulled for trend research: author, date, likes/comments/shares, full text, url."
+Creators,"Per-creator totals: reels, median plays, winners, best format."
+Sources,Where every sheet came from.
+Rules of use,"Creator handles and authors are internal reference only. Never show them in reels and never copy a line word for word. No client names, no post counts."

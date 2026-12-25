@@ -1,0 +1,8 @@
+Sheet,Source (in Downloads\reel-breakdowns unless noted)
+Reels,small_creators_vids\index.csv + breakdowns\*.md + small_creators_vids\<creator>\<code>.txt
+Hooks / CTAs / Creators,Derived from Reels
+Formats / Rules / Phrasebank,"~\.claude\skills\linkedin-reel-scriptwriter (SKILL.md, references\formats.md, references\phrasebank.md)"
+8x scripts,"8x_business_script_1.docx, 8x_business_scripts_2_3.docx"
+Context bank,8x_script_context_bank.docx
+Trending posts,treg_trending\all_posts.json (see linkedin_trending_posts_treg.docx for themes)
+Other reference docs,"dibratto_reel_breakdown.docx, saakshi_reel_breakdown.docx, ig_linkedin_niche_top_reels.docx, ig_linkedin_small_creators_high_views.docx, ig_linkedin_top_reels_transcripts.docx, ig_linkedin_reel_caption_edit_specs.docx, small_creators_breakdown_summary.docx"

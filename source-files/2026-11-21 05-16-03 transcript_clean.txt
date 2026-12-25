@@ -1,0 +1,17 @@
+1. [00:00:16.000 - 00:00:28.000] A VC-backed startup spent about $1 million on their marketing campaign.
+2. [00:00:28.000 - 00:00:33.000] All it did was fill up their sales calendar with wrong customers.
+3. [00:00:33.000 - 00:00:40.000] Well, that's what happened with Blandea.
+4. [00:00:40.000 - 00:00:47.000] Blandea is a startup which builds AI phone agents for businesses.
+5. [00:01:16.000 - 00:01:19.900] They had just raised $3.3 million and were doing $1 million in revenue.
+6. [00:01:24.500 - 00:01:26.500] But the founder wanted more attention.
+7. [00:01:34.517 - 00:02:27.440] So he took $1 million from his bank and put it into marketing — billboards, influencers, sports, and newsletters.
+8. [00:03:26.940 - 00:03:39.304] One billboard even said, "Still hiring humans," and had put a phone number on it — when you called, an AI agent would pick up and speak to you like a human being.
+9. [00:03:44.992 - 00:04:10.300] The video of it got 3.7 million views on Twitter, and the whole campaign brought in about $1 million in revenue, with an estimated ARR of $2 million raised.
+10. [00:04:28.300 - 00:04:30.300] But then things got messy.
+11. [00:04:58.608 - 00:05:11.300] People started signing up for spam calls, and resellers started putting their own logo on the platform.
+12. [00:05:56.620 - 00:06:18.262] The big enterprises they wanted as customers were nowhere in the pipeline, and the founder even had to admit in an interview that they had attention-market fit, not product-market fit.
+13. [00:06:30.740 - 00:06:45.460] So they had to let go of 50% of their customers, which made their revenue drop below $1 million.
+14. [00:06:45.460 - 00:07:00.980] That gave them time to take a breather and actually think about who they wanted as their ICP.
+15. [00:08:09.120 - 00:08:14.000] Today, Blandea sells AI voice agents only to regulated-industry enterprises.
+16. [00:08:14.000 - 00:08:38.240] Those same enterprises don't believe in billboards — so instead, Blandea had to build a whole onboarding process and compliance to make the enterprise feel that trust.
+17. [00:08:38.240 - 00:08:56.760] So the moral of the story is: you can get as much virality and as many signups as you want, but the only ones who'll pay are the ones who are actually your ICP — the ones who matter.

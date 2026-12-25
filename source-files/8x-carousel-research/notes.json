@@ -1,0 +1,54 @@
+{
+ "subtitle": "33 Instagram accounts that teach LinkedIn, X and founder visibility. 5,774 posts from 9 Dec 2024 to 9 Dec 2026: reels, carousels and single images. Pulled 9 Dec 2026 with Monid (scrapecreators). Total scrape cost $0.94.",
+ "alignment": [
+  "8x.business gets B2B founders seen on LinkedIn and X. It runs creator campaigns, EGC and ghostwriting (Echo / Ghost), and X ghostwriting.",
+  "Buyers: AI and SaaS companies that raised $10M+ (seed to Series C) in the US, UK, UAE and EU, plus the VCs behind them.",
+  "Goal on Instagram: be the account founders follow to learn LinkedIn and X. So the benchmark set is Instagram creators who teach LinkedIn growth, personal brand, founder content and ghostwriting.",
+  "Accounts were kept only if their feed is mostly about LinkedIn, founder content or B2B personal brand. _ghostwrite_ was dropped (collectibles brand, wrong niche)."
+ ],
+ "method": [
+  "Source: Monid endpoint scrapecreators /instagram/user-posts, paged back until posts were older than 9 Dec 2024 or the feed ran out.",
+  "Reel wins when views >= followers. This is the 'good for its size' bar, not an outlier filter, so smaller accounts count.",
+  "Carousel or image wins when likes+comments are 1.5x the account's own median, or engagement rate >= 3% of followers.",
+  "Instagram does not expose saves to scrapers. A save CTA in the caption is used as the save proxy.",
+  "Tables keep on-topic, non-paid posts from accounts with 1,000+ followers (reels also need 10k+ views). Paid posts, e.g. a Zomato collab with 277M views, are flagged and left out. The CSV keeps every winner.",
+  "Hook and topic tags come from regex on the caption. Treat them as directional, not exact."
+ ],
+ "patterns": {
+  "Format": [
+   "Carousels win most often: 431 of 1,241 cleared the bar (35%). Reels: 571 of 4,264 (13%). Images: 83 of 269 (31%).",
+   "Everyone is shifting to reels: 374 reels in H1 2025, 1,975 in H2 2026. Carousel win rate rose over the same time, from 27% to 38-41%. Fewer people make carousels, and the ones made land better.",
+   "Reels carry the reach. The 3.3M-view 'Comment AUDIT' reel (shraddhalinkedin) came from a 42k account. Carousels carry the trust and saves."
+  ],
+  "Hooks and CTAs": [
+   "Comment-keyword CTA ('comment BUILDERS', 'comment AUDIT', 'comment LSC') lifts carousels to 36.7% vs 31.7% base. On reels it drives comment counts in the thousands: 25k on one AUDIT reel, 40k on meghanify's AGENT reel.",
+   "First-person story openers win 38.5% on carousels. Number or $ results in the caption win 36.2%.",
+   "Question openers are the weakest: 4.1% on reels, 20.7% on carousels. Do not open with a question.",
+   "How-to openers ('How to Aura-Farm on LinkedIn') win 15.4% on reels, nearly double the 8.3% reel base.",
+   "Save-CTA carousels show a lower win rate (18.9%) on likes and comments. That fits: a saved post gets saved, not liked. We cannot see saves, so keep save CTAs on reference carousels and judge them on saves in our own insights."
+  ],
+  "Length": [
+   "Carousels with 10-20 slides win 37.4%. 4-9 slides sit at 29-30%. Go long when the post is a reference people come back to.",
+   "Reels over 60 seconds win about 10%, reels of 30 seconds or less about 5.5%. The niche watches long reels when they teach something."
+  ],
+  "Topics that work for 8x": [
+   "LinkedIn product news travels: digital business cards (36x followers), skill-verification feature (9.6x), LinkedIn articles cited by ChatGPT/Perplexity (21x account median).",
+   "Profile teardowns and audits: 'Comment AUDIT' reels from shraddhalinkedin hit 10-77x followers, again and again.",
+   "Writing and ghostwriting craft: dibratto '5,000 LinkedIn posts for 50+ tech founders' (373k views, 12x). robin_linkerpro 'Save this before you write your next script' (102x).",
+   "Anti-cringe positioning: courtlynnjohnson's 'The cringe is not the problem. The invisibility is.' and the 'Anti-Cringe content challenge' series. Founders' main fear is looking cringe. 8x can own that.",
+   "Founder-money content (aleckremins: YC alternatives, free non-dilutive money) pulls 10-14x followers. It is good bait for the funded-founder audience.",
+   "AI-tagged carousels win 36.8%, the highest topic. X/Twitter content is almost absent (13 posts in total). Nobody on Instagram is teaching X, so that slot is open."
+  ],
+  "What to copy into 8x posts": [
+   "Carousel: first-person or contrarian line on slide 1, 10+ slides, one keyword CTA ('comment GHOST for the template').",
+   "Reel: how-to or LinkedIn-news hook, 60-90 seconds, keyword CTA in caption and on screen.",
+   "Monthly series idea: 'LinkedIn changed this' news reels, a profile teardown of a funded founder, and an X playbook nobody else on Instagram covers."
+  ]
+ },
+ "files": [
+  "8x_IG_winners_2yr.docx: this report.",
+  "winners.csv: all 1,085 winners with metrics, topic and hook tags (opens in Excel).",
+  "ranked.json: all 5,774 posts with full captions plus the stats behind the tables.",
+  "raw/: untouched API responses, one file per account page."
+ ]
+}

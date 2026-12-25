@@ -1,0 +1,1 @@
+{"q": "\"go viral\" linkedin min_faves:300", "raw": "{\"result\":{\"error\":\"Rate limit exceeded — your plan allows 2 requests per second.\",\"retry_after\":null},\"_treg\":{\"http_status\":429,\"call_id\":\"01a26b4aca8f7dad90cbc7a2a084d498\",\"charged_micro\":0}}\n"}

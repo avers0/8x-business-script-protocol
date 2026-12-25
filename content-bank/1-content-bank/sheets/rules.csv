@@ -1,0 +1,55 @@
+Source,Section,Rule
+Skill,0. Intake (ask only what is missing; otherwise default and say so in one line),"Speaker / account. Default: Drishti, 8x.business, India-based, speaking to funded tech founders (US + India)."
+Skill,0. Intake (ask only what is missing; otherwise default and say so in one line),"Topic or the one takeaway. If none, offer 5 ideas across different formats (section 1)."
+Skill,0. Intake (ask only what is missing; otherwise default and say so in one line),"Real proof on hand. Client results, numbers, named methods. Never invent. Missing number -> [NEEDS REAL NUMBER]."
+Skill,0. Intake (ask only what is missing; otherwise default and say so in one line),Format (section 1) or let the skill pick.
+Skill,0. Intake (ask only what is missing; otherwise default and say so in one line),"CTA asset. Is there a concrete thing to send (template, swipe file, Claude skill, format doc)? If not, no keyword CTA."
+Skill,2. Structure,"Line 1 (0-3 s): the format hook. Aim it at ""you / your startup"". Stakes inside it or right after."
+Skill,2. Structure,"Line 2 (3-6 s): super hook. Money/result proof if there is a real one (works better as line 2 than as the opener). For satire, line 2 sharpens the joke instead."
+Skill,2. Structure,"Intro line, 3-12 s in, never first, one sentence, softened: ""For context, I'm Drishti. We write LinkedIn posts for VC-backed startups... so pay attention."" Skip it in pure satire or put it straight with a joke after (""so I'm technically overqualified to talk about this"")."
+Skill,2. Structure,"Body: numbered. ""Number one, you're gonna..."" Each item = ordinal + claim + one concrete example or line. 3-7 items. One visual change per item (laptop slide)."
+Skill,2. Structure,"Re-hooks every 2-3 items: ""But number four is the one founders skip."" Name the method if there is one."
+Skill,2. Structure,"Ending: ""That's it."" Then the CTA (section 3). Satire may end on ""Congratulations, you've [done X]. Now do it again in [N months]."" instead."
+Skill,3. CTA rules,"Default: ""That's it. Follow for more."" Follow and no-CTA beat comment keywords in every account with enough reels."
+Skill,3. CTA rules,"Satire / opinion: no CTA, or a joke (""and yes, we do take clients"")."
+Skill,3. CTA rules,"Comment keyword only with a concrete asset someone will actually send: a template, the exact prompt, a Claude skill, a format doc. ""Comment TEMPLATE and I'll send you the exact doc."" Never a generic ""GUIDE"" / ""cheat sheet""."
+Skill,3. CTA rules,"Teaching reels with steps: ""Save this before your next post. Follow for more."" is allowed."
+Skill,3. CTA rules,"Never ""link in bio"", never ""book a call"" as the only ask."
+Skill,4. Length and pace,"Target 45-60 s, ~170-230 words (speaking pace ~3.8 words/s). This band won in the closest account; 61-90 s was a dead zone there."
+Skill,4. Length and pace,"Satire Part N and ""progressively more niche"" lists may run 60-90 s. Hard ceiling 90 s."
+Skill,4. Length and pace,Pace does not separate winners. Do not pad and do not rush. A long reel is fine only when each item is a real step.
+Skill,5. Voice: Drishti / 8x.business,"Plain spoken English, short sentences, contractions. Talks to a founder, not to marketers. No jargon (""inbound pipeline"", ""thought leadership"", ""leverage"", ""content strategy"")."
+Skill,5. Voice: Drishti / 8x.business,"Tics allowed (from the model account, used lightly): ""Number one / two / three"", ""That's it."", ""and you'll be just fine"", ""Pay attention."""
+Skill,5. Voice: Drishti / 8x.business,"Proof line: ""we write LinkedIn posts for VC-backed startups"". Client results only if real; never client names or logos; mock cards use fictional Western names."
+Skill,5. Voice: Drishti / 8x.business,"Deadpan for satire: flat delivery, no wink, the joke is in the rule."
+Skill,5. Voice: Drishti / 8x.business,"Follow the anti-AI copy rules: no ""here's the thing"", no ""let's dive in"", no em-dash triplets, no ""game-changer"", no ""not X, it's Y"" more than once per script."
+Skill,6. Output format,Format chosen + why (one line).
+Skill,6. Output format,"3 hook options, recommended first."
+Skill,6. Output format,"Script as a table: time | VO line with [emotion] tag | laptop slide / on-screen text. Every VO line starts with an ElevenLabs-style tag: [confident], [deadpan], [curious], [teasing], [serious], [warm], [matter-of-fact], [amused], [urgent]."
+Skill,6. Output format,Fixed top title (max 2 lines) for the whole reel.
+Skill,6. Output format,CTA and what has to be ready to fulfil it.
+Skill,6. Output format,Word count + estimated seconds.
+Skill,6. Output format,Checklist (section 7) with ticks.
+Skill,7. Checklist (run before handing over),"Line 1 is a format hook from section 1, not a credential, stat or ""in the next X seconds""."
+Skill,7. Checklist (run before handing over),Line 2 adds proof or sharpens the stake. Any number is real or flagged [NEEDS REAL NUMBER].
+Skill,7. Checklist (run before handing over),"Intro line is 3-12 s in, one sentence."
+Skill,7. Checklist (run before handing over),"Body is numbered, every item has a concrete example."
+Skill,7. Checklist (run before handing over),A re-hook at least every 3 items.
+Skill,7. Checklist (run before handing over),"Ends ""That's it."" + follow / none / concrete-asset keyword. No generic GUIDE."
+Skill,7. Checklist (run before handing over),45-60 s (or up to 90 s for satire / niche ladder).
+Skill,7. Checklist (run before handing over),Every VO line has an [emotion] tag.
+Skill,7. Checklist (run before handing over),"No client names, no creator handles, no post counts, no covered 8x topics."
+Skill,7. Checklist (run before handing over),Anti-AI copy rules pass.
+Skill,7. Checklist (run before handing over),Not a sequel of a framework already posted. Format differs from the last 2 scripts.
+Cross-creator,Findings,"Hook shape beats production. Every account used title cards, cuts and slides; winners and losers looked the same. The words did the work."
+Cross-creator,Findings,Satire and list formats with a twist beat plain teaching in both accounts that tried satire.
+Cross-creator,Findings,"Proof works as line 2, not line 1. Credential-first and result-flex openers were among the worst hooks."
+Cross-creator,Findings,Named methods lift a teaching reel. 'Here's my tip' loses to 'the [named] method'.
+Cross-creator,Findings,CTA: 'That's it. Follow for more.' or no CTA beat comment keywords. Generic 'Comment GUIDE' was the worst CTA in three accounts.
+Cross-creator,Findings,"Length: 45-60 s for teaching, up to 90 s for satire or long lists. Pace never separated winners from losers."
+Cross-creator,Findings,Repeating a format or framework lowered medians. Rotate formats.
+8x house,Script rules,"Stakes first, then super hook. [emotion] tag on every VO line."
+8x house,Script rules,"Covered topics, do not repeat: 3 post types, first 5 posts, employee-generated content, Hook Report."
+8x house,Script rules,Never state post counts. Proof line: 'we write LinkedIn posts for VC-backed startups'.
+8x house,Script rules,End with 'That's it.' Comment keyword only with a concrete asset.
+8x house,Script rules,No client brand names. Creator handles never shown in reels.

@@ -1,0 +1,121 @@
+{
+ "summary": {
+  "title": "Short version",
+  "items": [
+   "162 reels pulled. Median 14.5K plays. 50 reels hit 2x median (29K+), 42 fell under half.",
+   "Most flops are the oldest reels (spring 2026, DY/DZ codes) and many have no speech at all. Part of the gap is the account being smaller then, so read old flops as 'format before audience', not 'bad format'.",
+   "Two formats carry the account: 'The art of X' satire listicles and Christian's proof-stacked LinkedIn how-tos. Together they hold most of the top 20.",
+   "Every hit names its format in the first line. Nobody opens with a question or a vague tease."
+  ]
+ },
+ "hits": {
+  "title": "What the hits share",
+  "items": [
+   "Satire listicle 'The art of the X' (startup offsite 221K, B2B merch drop 207K, founder LARP, discovery call, board meeting, pricing page, fundraise post, pivot post, webinar, Tech Week naming). 30-50 s, 18-37 cuts, green-screen over real photos of the thing being mocked. Blue hoodie + sunglasses + handheld mic = recurring character.",
+   "Authority how-to (90-day LinkedIn framework 372K = #1, THBM post 182K, AI slop list 152K, LinkedIn Maxing 101, CPIO). Opens with the claim, then the proof stack inside 10 s: '5,000+ posts for founders backed by these VCs... pay attention'. 79-141 s, few cuts, talking head over laptop with real analytics screenshots.",
+   "Tech-culture observation (headline shrinks as founders get richer 139K, X-bio version 83K, 'what your favorite tech podcast says about you' parts 1-2, every B2B conference ever 195K). Uses real public figures' profiles or podcast hosts as the visual. Insider joke the target audience recognises in 1 second.",
+   "Short skit (POV: cancelling a SaaS subscription, 17 s, 182K). One take, one joke, ends before it overstays.",
+   "'Build X's LinkedIn strategy with me' on real, famous startups (Cognition, Harvey, Vanta, Legora). Borrowed brand name = built-in curiosity.",
+   "Rapid list dumps (15 post ideas 150K, 40 posts for your next customer, copywriting books). Full list on screen so people pause and save.",
+   "Lead-magnet CTA: 'comment skill / repo and I'll send it'. Drives comments, which feeds reach.",
+   "Captions: small serif/clean text, centred mid-frame, 3-6 words at a time, occasional yellow key word. No pills, no emoji clutter."
+  ]
+ },
+ "flops": {
+  "title": "What the flops share",
+  "items": [
+   "No voice. Text-on-screen or B-roll reels with no spoken script almost all sit under half median.",
+   "Generic advice with no proof line and no named target ('tips for better posts').",
+   "Old account era: early reels before the character and the 'art of' format existed.",
+   "Long talking-head pieces that skip the proof stack: same length as the hits, no reason to keep watching."
+  ]
+ },
+ "steal": {
+  "title": "What to steal for 8x.business",
+  "items": [
+   "Run a recurring satire series aimed at B2B marketing rituals: 'The art of the creator campaign brief', 'The art of the LinkedIn launch post', 'The art of the ghostwritten founder post'. Same opener every time so the series becomes recognisable.",
+   "Put the proof stack in the first 10 s of every how-to: '800+ posts written for founders', real client view numbers (Dima +172% views). Then 'pay attention'.",
+   "Use real screenshots (LinkedIn analytics, profiles) as the B-roll. Keep client names out per team rule; public figures and famous startups are fair game.",
+   "Do 'build [famous startup]'s LinkedIn strategy' episodes. The brand name sells the click; the method sells 8x.",
+   "End how-tos with a comment-keyword lead magnet ('comment POSTS').",
+   "Keep skits under 20 s. Keep listicles 30-50 s with a cut every 1-2 s. Let how-tos run long only if every line teaches something."
+  ]
+ },
+ "visual": {
+  "DctEm8ugamJ": "Talking head behind open laptop, mic in hand. Opens on title card overlay ('How to build a LinkedIn presence in 90 days'), laptop screen shows 'Real Client Results' charts, then cuts to full-screen X/LinkedIn post screenshots as proof.",
+  "Det4up5RLs0": "Green-screen: Christian in blue hoodie + sunglasses, bottom half of frame, over real photos/stock of offsites (beach group photo, plane cabin, Wolf of Wall Street dinner still). Yellow serif title 'The Art of The Startup Offsite'. Small white caption mid-frame.",
+  "DaAsnnpgphh": "Selfie-mic shots filmed on location: plane window at sunset, conference stage, long dinner table, night street. Big yellow outlined title 'Every B2B conference ever'. Real-world locations do the joke.",
+  "DbViE8DRZDw": "Single selfie take, white Notion sweatshirt, outdoor greenery. Static caption box top: 'POV: you're trying to cancel a SaaS subscription'. Rest is performance.",
+  "DZXXYorx3X8": "Talking head, green tee, laptop. Title 'How to un-AI your writing' + subtitle 'Free Claude skill at the end'. Cuts to stack of LinkedIn post analytics (impressions). Ends on black card: 'I will give it to you if you comment the word skill'.",
+  "DemrEP5vZ_h": "Wide static shot, seated, sunglasses. Title '40 LinkedIn posts to get your next customer (I've written 5000 posts for 50 founders)'. Numbered list 1-40 printed on screen at once: pause-and-save bait.",
+  "DgILGZExiBJ": "White background, red hoodie, bottom of frame. Real LinkedIn headline cards (Roshan Farhan, Kevin Rose) pop above head. Black label tags ('Ramp. X Stripe. Angel'). Ends 'Follow for more (I want exit money)'.",
+  "DgVW_fUPpBU": "White background, cut-out talking head bottom. Cursor logo + title 'Build Legora's LinkedIn Strategy With Me'. Clean, minimal, product-demo feel.",
+  "DePWQ8tP8BU": "Green-screen over real merch photos (swag table, Gildan blank tee tag, 'Shift Worship' print, Goodwill donation bin). Title 'The Art of The B2B Merch Drop'. Story arc ends at Goodwill = punchline.",
+  "Dd1P6m8RhPg": "Green-screen over black-and-white and colour portraits of podcast hosts, Christian in blue hoodie bottom. Caption phrases in yellow mid-frame ('Your interests somehow span', 'with a message'). Part 2 of a series."
+ },
+ "recording_by_rank": [
+  "Desk setup: phone on tripod at eye level across a desk, open laptop between him and camera, mini wireless mic held in hand. Laptop screen replaced in edit with title cards, analytics and post screenshots. Window/room light, home office. 3 cuts in 79 s. Title on screen from frame 1.",
+  "Green-screen: filmed against plain backdrop, cut out and placed in bottom half of frame over full-screen photos/stills of the thing he mocks. Mini wireless mic held in hand. One take, chopped into one line per shot; background photo changes every line. Blue hoodie + sunglasses character. 18 cuts in 46 s.",
+  "Green-screen: filmed against plain backdrop, cut out and placed in bottom half of frame over full-screen photos/stills of the thing he mocks. Mini wireless mic held in hand. One take, chopped into one line per shot; background photo changes every line. Blue hoodie. Photos of real swag, story ends at Goodwill bin.",
+  "Walk-and-talk selfie on location (plane window, conference stage, dinner table, street at night). Wired earphones as mic. 37 cuts in 48 s, each a new place. Big outlined title over first shot.",
+  "Desk setup: phone on tripod at eye level across a desk, open laptop between him and camera, mini wireless mic held in hand. Laptop screen replaced in edit with title cards, analytics and post screenshots. Window/room light, home office. Purple accent light behind. 141 s, 10 cuts. Laptop screen shows THBM framework step by step.",
+  "Single selfie take outdoors, white Notion sweatshirt, mic in hand. Top caption box fixed whole reel. 17 s, 2 cuts. Pure acting.",
+  "Desk setup: phone on tripod at eye level across a desk, open laptop between him and camera, mini wireless mic held in hand. Laptop screen replaced in edit with title cards, analytics and post screenshots. Window/room light, home office. Green tee. Cuts to stack of LinkedIn analytics screenshots, ends on black text card with comment keyword.",
+  "Seated at desk, phone on tripod, writes keywords on paper with pen on camera ('cheat', 'pitch'). Fixed top caption ('Explaining ... but you are NOT smarter than a 5th grader'). Profile screenshots cut in.",
+  "Wide static: phone on tripod far back, sits in chair full-body, mic in hand. Whole numbered list printed on screen above him. Barely any cuts. Sunglasses, 1 cut in 79 s.",
+  "White background: cutout of him (bottom third) on plain white, big black title text above. Profile/logo cards pop in over head. Red hoodie. Real founder LinkedIn headlines as cards.",
+  "Green-screen: filmed against plain backdrop, cut out and placed in bottom half of frame over full-screen photos/stills of the thing he mocks. Mini wireless mic held in hand. One take, chopped into one line per shot; background photo changes every line. Blue hoodie. Black-and-white podcast host portraits behind, yellow phrase captions mid-frame.",
+  "Selfie: phone front camera at arm's length, single take at home, mini mic in hand. Screenshots/screen recordings cut in over or under him in edit. Blue tee, home. Opens on old photo green-screen title, then selfie with app screenshots cut in. 32 cuts.",
+  "Green-screen: filmed against plain backdrop, cut out and placed in bottom half of frame over full-screen photos/stills of the thing he mocks. Mini wireless mic held in hand. One take, chopped into one line per shot; background photo changes every line. Over movie stills (typing scene, Steve Carell). 24 cuts.",
+  "Selfie at home, white tee, holds printed cards to camera (LinkedIn logo, post screenshots). Fixed top caption '...not smarter than a 5th grader'.",
+  "Green-screen: filmed against plain backdrop, cut out and placed in bottom half of frame over full-screen photos/stills of the thing he mocks. Mini wireless mic held in hand. One take, chopped into one line per shot; background photo changes every line. Sunglasses + black tee. Real case study web pages behind.",
+  "Green-screen: filmed against plain backdrop, cut out and placed in bottom half of frame over full-screen photos/stills of the thing he mocks. Mini wireless mic held in hand. One take, chopped into one line per shot; background photo changes every line. Houston tee. Illustrated San Francisco backdrops instead of photos.",
+  "Green-screen: filmed against plain backdrop, cut out and placed in bottom half of frame over full-screen photos/stills of the thing he mocks. Mini wireless mic held in hand. One take, chopped into one line per shot; background photo changes every line. Black tee, sunglasses in one shot. Illustrated office + real LinkedIn post screenshots.",
+  "Green-screen: filmed against plain backdrop, cut out and placed in bottom half of frame over full-screen photos/stills of the thing he mocks. Mini wireless mic held in hand. One take, chopped into one line per shot; background photo changes every line. Dark tee. Film stills (Office Space, Joker) behind.",
+  "Green-screen: filmed against plain backdrop, cut out and placed in bottom half of frame over full-screen photos/stills of the thing he mocks. Mini wireless mic held in hand. One take, chopped into one line per shot; background photo changes every line. Plaid shirt + sunglasses. Podcast host portraits and book covers behind.",
+  "Green-screen: filmed against plain backdrop, cut out and placed in bottom half of frame over full-screen photos/stills of the thing he mocks. Mini wireless mic held in hand. One take, chopped into one line per shot; background photo changes every line. Blue zip jacket. Funding headline graphics then reaction stills. 32 cuts in 47 s.",
+  "White background: cutout of him (bottom third) on plain white, big black title text above. Profile/logo cards pop in over head. Black hoodie. Real X bios as cards.",
+  "Wide static: phone on tripod far back, sits in chair full-body, mic in hand. Whole numbered list printed on screen above him. Barely any cuts. White outfit in armchair, list of 26 items on screen.",
+  "White background: cutout of him (bottom third) on plain white, big black title text above. Profile/logo cards pop in over head. 1 cut in 171 s: one long take with app/strategy visuals overlaid.",
+  "Close selfie in office with pink light, wired earphones. GitHub repo screenshot pinned top. Small blue label captions.",
+  "Desk setup: phone on tripod at eye level across a desk, open laptop between him and camera, mini wireless mic held in hand. Laptop screen replaced in edit with title cards, analytics and post screenshots. Window/room light, home office. Red sweater. 'Just so you know I'm not lying' shown on laptop, then invoice screenshots as proof.",
+  "Green-screen: filmed against plain backdrop, cut out and placed in bottom half of frame over full-screen photos/stills of the thing he mocks. Mini wireless mic held in hand. One take, chopped into one line per shot; background photo changes every line. Black hoodie. Hotel hallway backdrops + pricing-page UI.",
+  "Green-screen: filmed against plain backdrop, cut out and placed in bottom half of frame over full-screen photos/stills of the thing he mocks. Mini wireless mic held in hand. One take, chopped into one line per shot; background photo changes every line. Blue tee over train-station photo, book covers swapped in.",
+  "Desk setup: phone on tripod at eye level across a desk, open laptop between him and camera, mini wireless mic held in hand. Laptop screen replaced in edit with title cards, analytics and post screenshots. Window/room light, home office. Medium-wide, 1 cut in 85 s.",
+  "Desk setup: phone on tripod at eye level across a desk, open laptop between him and camera, mini wireless mic held in hand. Laptop screen replaced in edit with title cards, analytics and post screenshots. Window/room light, home office. Startup name (Vanta, Cognition) shown on laptop screen.",
+  "Selfie: phone front camera at arm's length, single take at home, mini mic in hand. Screenshots/screen recordings cut in over or under him in edit. Blue shirt, living room. Phone screen recordings of the X tweet-screenshot method.",
+  "Desk shot, phone on tripod, writes on yellow legal pad on camera. Fixed top caption. Analytics screenshot inserts.",
+  "Desk setup: phone on tripod at eye level across a desk, open laptop between him and camera, mini wireless mic held in hand. Laptop screen replaced in edit with title cards, analytics and post screenshots. Window/room light, home office. Laptop shows slide per step (topics, frameworks, proof).",
+  "Green-screen cutout bottom corner over white doc pages and analytics list. Blue hoodie.",
+  "Small green-screen cutout over full-screen copywriting pages/book covers, wired earphones.",
+  "Split screen: selfie in top half, screen recording or graphic in bottom half. LinkedIn post top, selfie in office below. 1 cut in 29 s.",
+  "Wide seated on outdoor patio chair, sunglasses, mic in hand. Illustrated title card first, then phone-keyboard comment recording inserted.",
+  "Selfie: phone front camera at arm's length, single take at home, mini mic in hand. Screenshots/screen recordings cut in over or under him in edit. Green tee, living room. Phone screen recording of the newsjack method.",
+  "Selfie: phone front camera at arm's length, single take at home, mini mic in hand. Screenshots/screen recordings cut in over or under him in edit. Glasses, varsity tee. LinkedIn analytics screenshots cut in.",
+  "Selfie holding stack of books to camera, 1 take, 40 s.",
+  "Selfie: phone front camera at arm's length, single take at home, mini mic in hand. Screenshots/screen recordings cut in over or under him in edit. Blue hoodie, warm home light. Follower-growth chart + post screenshot inserts.",
+  "Desk setup: phone on tripod at eye level across a desk, open laptop between him and camera, mini wireless mic held in hand. Laptop screen replaced in edit with title cards, analytics and post screenshots. Window/room light, home office. Pink shirt, brick wall. Laptop shows Harvey strategy slides. 149 s.",
+  "Split screen: selfie in top half, screen recording or graphic in bottom half. Red hoodie by window on top, tier list graphic filling in below.",
+  "Selfie, white tee, holds printed LinkedIn card. Fixed top caption '...5th grader' series. 1 cut.",
+  "Split screen: selfie in top half, screen recording or graphic in bottom half. Selfie top, LinkedIn app screen recording bottom. 1 cut.",
+  "Split screen: selfie in top half, screen recording or graphic in bottom half. Selfie top, blank-to-strategy graphic bottom. 2 cuts.",
+  "Green-screen cutout small, bottom-left, over real impressions chart. 1 cut.",
+  "Green-screen: filmed against plain backdrop, cut out and placed in bottom half of frame over full-screen photos/stills of the thing he mocks. Mini wireless mic held in hand. One take, chopped into one line per shot; background photo changes every line. Blue hoodie. Real Tech Week event posters behind.",
+  "Green-screen: filmed against plain backdrop, cut out and placed in bottom half of frame over full-screen photos/stills of the thing he mocks. Mini wireless mic held in hand. One take, chopped into one line per shot; background photo changes every line. Houston tee over illustrated SF and real tech-photo collage. 2 cuts.",
+  "Wide static: phone on tripod far back, sits in chair full-body, mic in hand. Whole numbered list printed on screen above him. Barely any cuts. Sunglasses, 15 items listed.",
+  "Green-screen: filmed against plain backdrop, cut out and placed in bottom half of frame over full-screen photos/stills of the thing he mocks. Mini wireless mic held in hand. One take, chopped into one line per shot; background photo changes every line. Blue zip jacket. Real webinar landing pages behind. 18 cuts."
+ ],
+ "recording": {
+  "title": "How the hits were recorded (setups ranked by how often they show up in hits)",
+  "items": [
+   "Green-screen satire (~19 of 50 hits): cut-out in bottom half over full-screen photos, new photo every line. Used for every 'Art of X' and podcast/tech-culture reel. Cheap: one take in front of a wall, all the work is in the edit.",
+   "Desk + laptop (~10): tripod across desk, laptop open, screen replaced with slides/screenshots in edit. Used for the long authority how-tos, incl. #1 at 372K.",
+   "Selfie at home (~10): front camera, one take, screen recordings cut in. Used for single-tactic posts.",
+   "Wide seated list (4): tripod far back, full numbered list on screen, almost no cuts. Built for saves.",
+   "White background cut-out (4): plain white, big black title, cards pop over head. Clean 'product' look.",
+   "Split screen (4): selfie on top, app recording or graphic below.",
+   "Location walk-and-talk (1, 194K): wired earphones, new location every 1-2 s.",
+   "Constants across all: small wireless mic always visible in hand (it's a prop as much as a mic), title text on screen from frame 1, small clean captions mid-frame, recurring outfits per series (blue hoodie + sunglasses = satire character)."
+  ]
+ }
+}
